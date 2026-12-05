@@ -42,9 +42,13 @@ An Xbox (or any SDL-supported) controller works out of the box, and so do keyboa
 | Bat swing     | LT or B             | Right mouse button / F |
 | Dash          | A                   | Space                  |
 | Reload        | X                   | R                      |
+| Hinge oil     | L3 (click stick)    | H                      |
 | Switch weapon | LB / RB / D-pad     | Q / E / 1-4            |
 | Map           | View                | Tab                    |
 | Pause / menu  | Start               | Esc                    |
+
+**Hinge oil** is your heal: a squirt gives back 40% of your health over a moment, then the
+can takes 25 seconds to refill (the can by your health bar shows how full it is).
 
 In the game, Esc / Start opens the menu; **Settings** has the difficulty (Easy, Normal or
 Hard), the volume, fullscreen and the full list of controls. F11 also toggles fullscreen.
