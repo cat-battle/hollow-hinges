@@ -3,7 +3,8 @@
 An isometric horror shooter by Battle Cat Games. You wake at the Crossroads, a moonlit clearing where crooked
 doors stand on their own. Walk through one to enter its nightmare: a haunted corn maze full
 of clowns, an alien mothership, a spider-infested cave, a Christmas town with a very bad
-Santa, a neon city of ghosts, and a zoo whose animals have gone wrong.
+Santa, a neon city of ghosts, a zoo whose animals have gone wrong, and a hospital overrun
+by zombies.
 
 ## Download
 
@@ -15,7 +16,7 @@ Get the latest version from the **[Releases page](https://github.com/cat-battle/
 | Windows (64-bit), no install | `hollow-hinges-<version>-windows-x86_64.zip` |
 | Linux (x86_64) | `hollow-hinges-<version>-linux-x86_64.tar.gz` |
 
-Each one includes the game, the level editor and the six levels.
+Each one includes the game, the level editor and the seven levels.
 
 ## Running
 
