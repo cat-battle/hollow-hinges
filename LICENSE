@@ -1,21 +1,42 @@
-MIT License
+Hollow Hinges Freeware License
 
-Copyright (c) 2026 Battle Cat Games
+Copyright (c) 2026 Battle Cat Games. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+"The game" means Hollow Hinges as released by Battle Cat Games: the game, the
+level editor and the levels that come with them.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+You may:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. Download, install and play the game free of charge, on as many computers as
+   you like.
+2. Share complete, unmodified copies of an official download, free of charge,
+   as long as this file stays with it.
+3. Make levels with the level editor. Levels you make are yours, and you may
+   share them however you like.
+4. Record, stream and publish videos and screenshots of the game, including
+   ones you earn money from.
+
+You may not:
+
+1. Sell, rent or charge for the game, or bundle it with something that is sold.
+2. Modify, decompile or reverse engineer the game, except where the law gives
+   you that right regardless of this license.
+3. Remove or change the copyright and license notices.
+4. Use the names "Hollow Hinges" or "Battle Cat Games" to promote anything else
+   without written permission.
+
+Anything not allowed above needs written permission from Battle Cat Games.
+
+Earlier versions: Hollow Hinges 0.6.0 and earlier were released under the MIT
+License. Those versions stay under the MIT License. This license covers every
+later version.
+
+Third-party software: the game includes SDL3, which is under the zlib license
+(see LICENSE-SDL3.txt). This license does not change SDL3's terms.
+
+THE GAME IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL BATTLE CAT GAMES BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+GAME OR ITS USE.

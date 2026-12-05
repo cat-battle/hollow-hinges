@@ -23,7 +23,7 @@ Each one includes the game, the level editor and the five levels.
   (uninstall it from Settings > Apps). Or unzip the `.zip` and double-click `topdown.exe`.
   The level editor is `topdown-editor.exe`. Windows may warn that the app is from an
   unknown publisher; click *More info*, then *Run anyway*.
-- **Linux:** run `./topdown`. The level editor is `./topdown-editor`. Keep the `lib/`
+- **Linux:** run `./hollowhinges`. The level editor is `./topdown-editor`. Keep the `lib/`
   folder next to the executables. It holds the SDL3 library the game uses.
 
 Keep the `levels/` folder next to the game. Levels you make in the editor are saved in
@@ -50,6 +50,8 @@ In the game, Esc / Start opens the menu; **Settings** has the difficulty (Easy, 
 Hard), the volume, fullscreen and the full list of controls. F11 also toggles fullscreen.
 The game remembers your settings next time. Press F1 in the editor for its controls.
 
-Hollow Hinges is MIT licensed (see LICENSE). Built with SDL3 (zlib license; its licence text ships in each download).
+Hollow Hinges is free to play and to share unmodified; it may not be sold or modified (see
+LICENSE). Versions 0.6.0 and earlier were released under the MIT License. Built with SDL3
+(zlib license; its licence text ships in each download).
 
 This repository only hosts the game's downloads.
