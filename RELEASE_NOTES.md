@@ -1,0 +1,103 @@
+# Hollow Hinges release notes
+
+Newest first. Only the latest version is kept on the Releases page; this file keeps the
+history. Your settings and levels carry over between versions unless noted.
+
+## 0.11.0 (2026-12-05)
+
+- **A closer view.** The camera now sits nearer the action by default, with more detail in the
+  grass and stonework, and thinner lines, sparks and text that stay crisp at the new scale.
+  The camera stays locked on you.
+- **Zoom.** Pull the view back or push it in with Ctrl + mouse wheel or `-` / `=` on the
+  keyboard, or by clicking the right stick (R3) on a controller. The default is the closest
+  view; your choice is remembered.
+- **Boss fights keep the boss in frame.** The view nudges toward the boss and pulls back a
+  little during the fight, so you can see what's coming.
+
+## 0.10.1 (2026-12-05)
+
+- **A smaller kill combo.** The combo counter now sits in the bottom-right corner, just above
+  the kills line, in a small gold font, instead of taking over the middle of the screen.
+- The README now mentions the screen shake setting.
+
+## 0.10.0 (2026-12-05)
+
+- **Restart straight from the death screen.** Dying now offers RESTART and BACK TO HUB.
+- **Boss health bar.** A bar at the top of the screen shows the boss's name and health,
+  shifting from green through yellow to red, flashing when you land a hit.
+- **Kill combos.** Chain kills within a couple of seconds and a gold multiplier appears on
+  screen. Your best combo is shown at the end of a run.
+- **Damage numbers** float up from enemies when you hit them.
+- **Five new perks:** Iron Grip (less weapon spread), Scavenger (more ammo from pickups),
+  Adrenaline (faster when hurt), Last Stand (more damage when hurt) and Juggernaut (less
+  knockback).
+- **Weapons run dry gracefully.** When your current weapon is completely empty, the game
+  switches to one that still has ammo.
+- **Weapon names** appear above shotgun and machine gun pickups you don't own yet when you
+  get close.
+- **Low-health vignette.** The screen edges pulse red when you're badly hurt.
+- **Enemies on the minimap**, in the parts of the maze you have explored. Bosses show larger.
+- **Accuracy** is shown on the victory and death screens.
+- **Screen shake setting** (0 to 100%) in the settings menu.
+- **Cleared levels are remembered** between sessions, so the candles stay lit.
+
+## 0.9.0 (2026-12-04)
+
+- **A new level: Mercy General.** A seventh door has appeared at the Crossroads: emergency
+  swing doors under a sign that can't keep its R lit. Behind them is a hospital under
+  quarantine, and the patients are not well.
+- **Zombies.** Shamblers lurch at you and bite, and they don't always stay down: finish them
+  while they're on the floor. Some of the bodies you pass are only playing dead. Crawlers drag
+  themselves along and grab your ankles. Nurses keep their distance and throw sedative syringes
+  that slow you down. Bloaters vomit bile, and burst when they die, so don't kill one up close.
+- **A new boss: The Surgeon.** He is waiting in the operating theatre with a bone saw, a head
+  mirror and two extra arms he stitched on himself. He throws scalpels, charges with the saw,
+  and calls in patients he was saving for later.
+- **The building fights back.** Curtains hide whatever is standing behind them. Biohazard
+  spills slow you down. Every so often the power fails, and you have only your flashlight and
+  the red emergency lights until the generator comes back.
+
+## 0.8.0 (2026-12-04)
+
+- **A new level: The Menagerie**, a zoo whose animals have gone wrong, with Old Gnash the
+  lion as its boss.
+
+## 0.7.0 (2026-12-04)
+
+- **Hinge oil**, your own heal. Press H (or click the left stick, L3) to get back 40% of your
+  health over a moment; the can then takes 25 seconds to refill. A small can by the health bar
+  shows how full it is, and a tip explains it the first time you're hurt.
+
+## 0.6.1 (2026-12-04)
+
+- On Linux the game is now run as `./hollowhinges` instead of `./topdown`. No gameplay
+  changes.
+
+## 0.6.0 (2026-12-04)
+
+- **Difficulty setting** (Easy, Normal, Hard) in Settings, remembered between sessions.
+
+## 0.5.1 (2026-12-04)
+
+- The licence now names Battle Cat Games as the copyright holder. No gameplay changes.
+
+## 0.5.0 (2026-12-04)
+
+- Volume and fullscreen are remembered between sessions.
+
+## 0.4.0 (2026-12-04)
+
+- **Loading screen** with the Battle Cat Games studio card.
+- **Settings menu** with volume, fullscreen and the controls list.
+
+## 0.3.0 (2026-12-04)
+
+- **App icon:** a crooked door on big iron hinges in front of a full moon.
+- **Windows installer** (`.msi`): installs per user with no admin rights, adds Start menu
+  shortcuts for the game and the editor, upgrades older versions in place and uninstalls
+  cleanly from Settings > Apps.
+- Levels you make in the editor are saved in your own folder, so they survive upgrades.
+
+## 0.2.0 (2026-12-01)
+
+- First standalone builds for Linux and Windows, including the level editor.
