@@ -3,6 +3,18 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.11.2 (2026-12-06)
+
+- **Death screen mouse.** Moving the mouse over RESTART or BACK TO HUB now highlights it, as
+  in the other menus.
+- **The corn maze always has a way through.** If a generated maze ever leaves the big top cut
+  off, the game now cuts a path to it instead of handing you a level you can't finish.
+- **Stricter level files.** A level file with a mistake in it (a bad number, an unknown theme
+  or boss, a start point outside the map) is now rejected, naming the line, instead of
+  loading with wrong values.
+- Tidying and new automated checks behind the scenes. Nothing else about how the game plays
+  has changed.
+
 ## 0.11.1 (2026-12-06)
 
 - **Settings menu clicks.** Clicking the "<" arrow on a setting (to turn the volume down, for
