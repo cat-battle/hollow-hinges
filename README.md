@@ -52,7 +52,7 @@ An Xbox (or any SDL-supported) controller works out of the box, and so do keyboa
 can takes 25 seconds to refill (the can by your health bar shows how full it is).
 
 In the game, Esc / Start opens the menu; **Settings** has the difficulty (Easy, Normal or
-Hard), the volume, fullscreen and the full list of controls. F11 also toggles fullscreen.
+Hard), the volume, the screen shake, fullscreen and the full list of controls. F11 also toggles fullscreen.
 The game remembers your settings next time. Press F1 in the editor for its controls.
 
 Hollow Hinges is free to play and to share unmodified; it may not be sold or modified (see
