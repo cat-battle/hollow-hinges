@@ -18,6 +18,8 @@ Get the latest version from the **[Releases page](https://github.com/cat-battle/
 
 Each one includes the game, the level editor and the seven levels.
 
+See [RELEASE_NOTES.md](RELEASE_NOTES.md) for what changed in every version.
+
 ## Running
 
 - **Windows:** run the `.msi` installer, then start Hollow Hinges from the Start menu
