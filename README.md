@@ -54,6 +54,12 @@ An Xbox (or any SDL-supported) controller works out of the box, and so do keyboa
 **Hinge oil** is your heal: a squirt gives back 40% of your health over a moment, then the
 can takes 25 seconds to refill (the can by your health bar shows how full it is).
 
+**Kill combos** pay: chain kills within a couple of seconds for bonus XP (up to double), and
+every fifth kill in a chain tops up your hinge oil. When you level up, perks tagged
+**SPECIAL** change how you play (an exploding dash, bullets that pierce or ricochet) and
+can be taken once a run. In a boss fight, a red ring or line on the ground shows where the
+next hit will land.
+
 In the game, Esc / Start opens the menu; **Settings** has the difficulty (Easy, Normal or
 Hard), the volume, the screen shake, fullscreen and the full list of controls. F11 also toggles fullscreen.
 The game remembers your settings next time. Press F1 in the editor for its controls.

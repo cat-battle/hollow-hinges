@@ -3,6 +3,26 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.12.0 (2026-12-06)
+
+- **Every boss has a move of its own.** Mr. Giggles juggles bombs. The Mother sweeps a stream
+  of acid across the arena. The Broodmother snares you with a web and reels you in (dash to
+  tear it). Bad Santa drops a line of presents on you. The Banshee's scream kills your
+  flashlight. Old Gnash pounces three times in a row. The Surgeon cuts the power and charges
+  out of the dark. Below half health each one gets nastier.
+- **The arenas fight back.** Knives close in from the edge of the big top, acid drips from the
+  hive's vents, egg sacs fall and hatch, a blizzard shoves you about, dead signs arc to ground
+  where you stand, things snap at you through the bars of the lion pit, and sedative gas fills
+  the operating theatre. A red ring or line on the ground always shows where a hit will land.
+- **Seven special perks**, tagged SPECIAL in gold, each taken once a run: Blast Dash (your dash
+  leaves an explosion), Tactical Roll (dashing reloads your weapon), Piercing Rounds, Ricochet,
+  Home Run (shots you bat back explode), Frenzy (kill combos speed up your feet and trigger)
+  and Spite (getting hurt sets off a blast around you).
+- **Kill combos pay out.** From the third kill in a chain, each kill gives 10% more XP, up to
+  double, and every fifth kill takes 4 seconds off your hinge oil refill.
+- **Heavier hits.** The world holds for a few frames when the bat connects, when something big
+  dies, when you get hurt and when a boss goes down.
+
 ## 0.11.2 (2026-12-06)
 
 - **Death screen mouse.** Moving the mouse over RESTART or BACK TO HUB now highlights it, as
