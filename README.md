@@ -45,6 +45,7 @@ An Xbox (or any SDL-supported) controller works out of the box, and so do keyboa
 | Reload        | X                   | R                      |
 | Hinge oil     | L3 (click stick)    | H                      |
 | Switch weapon | LB / RB / D-pad     | Q / E / 1-4            |
+| Zoom          | R3 (click stick)    | Ctrl + wheel, - / =    |
 | Map           | View                | Tab                    |
 | Pause / menu  | Start               | Esc                    |
 
