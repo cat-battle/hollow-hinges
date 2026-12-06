@@ -3,6 +3,12 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.11.1 (2026-12-06)
+
+- **Settings menu clicks.** Clicking the "<" arrow on a setting (to turn the volume down, for
+  example) now does what it says. It used to turn the value up, because the click was judged
+  against the middle of the screen instead of the arrows themselves.
+
 ## 0.11.0 (2026-12-05)
 
 - **A closer view.** The camera now sits nearer the action by default, with more detail in the
