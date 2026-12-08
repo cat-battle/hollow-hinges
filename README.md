@@ -1,7 +1,7 @@
 # Hollow Hinges
 
 An isometric horror shooter by Battle Cat Games. You wake at the Crossroads, a moonlit clearing where crooked
-doors stand on their own. Walk through one to enter its nightmare: a haunted corn maze full
+doors stand on their own, each hiding a nightmare: a haunted corn maze full
 of clowns, an alien mothership, a spider-infested cave, a Christmas town with a very bad
 Santa, a neon city of ghosts, a zoo whose animals have gone wrong, and a hospital overrun
 by zombies.
@@ -31,7 +31,8 @@ See [RELEASE_NOTES.md](RELEASE_NOTES.md) for what changed in every version.
 
 Keep the `levels/` folder next to the game. Levels you make in the editor are saved in
 your own folder, so they survive uninstalling and upgrading: `%APPDATA%\HollowHinges\levels`
-on Windows, `~/.local/share/HollowHinges/levels` on Linux.
+on Windows, `~/.local/share/HollowHinges/levels` on Linux. Play your own levels from the
+editor (F5): their doors at the Crossroads stay locked.
 
 An Xbox (or any SDL-supported) controller works out of the box, and so do keyboard and mouse.
 
@@ -59,6 +60,14 @@ every fifth kill in a chain tops up your hinge oil. When you level up, perks tag
 **SPECIAL** change how you play (an exploding dash, bullets that pierce or ricochet) and
 can be taken once a run. In a boss fight, a red ring or line on the ground shows where the
 next hit will land.
+
+**Runs.** Three doors at the Crossroads are marked I, II and III. Door I starts tonight's
+run: those three levels back to back, with your level, perks and weapons carried from one
+to the next and tougher enemies each time. Dying ends the run, but you keep every **tooth**
+you pulled. Stand by the signpost and press A / Enter to trade teeth to the crow for things
+that last: the SPECIAL perks, a gun to start with, more health. Win a run and the crow
+lets you raise the **dread**, which makes the night harder and pays more. The other doors
+stay locked: the night decides where you go.
 
 In the game, Esc / Start opens the menu; **Settings** has the difficulty (Easy, Normal or
 Hard), the volume, the screen shake, fullscreen and the full list of controls. F11 also toggles fullscreen.

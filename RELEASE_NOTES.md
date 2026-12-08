@@ -3,6 +3,25 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.13.0 (2026-12-07)
+
+- **Runs.** Each visit to the Crossroads, three doors are marked I, II and III. Door I starts
+  tonight's run: those three levels back to back, each ending in its boss. Your level, perks,
+  weapons and ammo carry over, you get half your health back between stages, and the enemies
+  get tougher. Dying ends the run: there are no second tries.
+- **Teeth and the crow.** Everything you kill in a run pays teeth, bosses pay a bonus, and you
+  keep them even if you die or quit. Trade them to the crow on the signpost for things that
+  last: the special perks, a shotgun or machine gun to start with, more health, more teeth.
+- **Dread.** Winning a run opens the next level of dread, up to 5. Each one makes the night
+  harder and pays more teeth.
+- **The special perks now start locked.** Buy each from the crow to add it to the level-up draw.
+- **Only door I opens.** You can no longer pick any level from the Crossroads. Your own levels
+  are played from the editor (F5).
+- **See what is behind the walls.** Walls in front of nearby enemies now fade, and low things
+  such as boulders stay solid, so they no longer turn into obstacles you can't see.
+- **A won fight stays won.** After a boss takes the final blow, a leftover shockwave or acid
+  puddle can no longer kill you.
+
 ## 0.12.0 (2026-12-06)
 
 - **Every boss has a move of its own.** Mr. Giggles juggles bombs. The Mother sweeps a stream
