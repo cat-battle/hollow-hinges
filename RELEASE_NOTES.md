@@ -3,6 +3,11 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.13.1 (2026-12-08)
+
+- **Weapon names appear where they should.** The name of a gun lying on the ground now floats
+  above it, instead of off toward the top left of the screen (sometimes over your health bar).
+
 ## 0.13.0 (2026-12-07)
 
 - **Runs.** Each visit to the Crossroads, three doors are marked I, II and III. Door I starts
