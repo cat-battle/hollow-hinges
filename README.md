@@ -68,13 +68,12 @@ you pulled. Stand by the signpost and press A / Enter to trade teeth to the crow
 that last: the SPECIAL perks, a gun to start with, more health. Win a run and the crow
 lets you raise the **dread**, which makes the night harder and pays more. The other doors
 stay locked: the night decides where you go.
+Quit in the middle of a run and the Crossroads menu offers **Continue run**, which puts you back at
+the start of the stage you were on.
 
 In the game, Esc / Start opens the menu; **Settings** has the difficulty (Easy, Normal or
-Hard), the volume, the screen shake, fullscreen and the full list of controls. F11 also toggles fullscreen.
+Hard), the music and sound volume, the screen shake, fullscreen and the full list of controls. F11 also toggles fullscreen.
 The game remembers your settings next time. Press F1 in the editor for its controls.
 
 Hollow Hinges is free to play and to share unmodified; it may not be sold or modified (see
-LICENSE). Versions 0.6.0 and earlier were released under the MIT License. Built with SDL3
-(zlib license; its licence text ships in each download).
-
-This repository only hosts the game's downloads.
+LICENSE.txt). Built with SDL3 (zlib license, see LICENSE-SDL3.txt).

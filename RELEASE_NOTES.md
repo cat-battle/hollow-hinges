@@ -3,6 +3,17 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.14.0 (2026-12-08)
+
+- **A door out of the boss room.** When a boss falls on a run, a door grows where it died,
+  dressed as the next stage's door at the Crossroads, and you walk through it. The stage
+  screen between stages is gone; the last boss's door leads to the end of the run.
+- **Leave a run with ESC.** After a boss, the pause menu's LEAVE THE RUN, KEEP THE TEETH
+  takes you back to the Crossroads with the teeth you earned (no win, no new dread level).
+- **Quit and resume a run.** Closing the game mid-run saves it; CONTINUE RUN in the Crossroads
+  menu replays that stage from its start. Starting a new run asks first.
+- **Music and sound-effect volume** are separate sliders in the settings.
+
 ## 0.13.2 (2026-12-08)
 
 - **Nothing changes in play.** The boss, player, weapon and per-frame game code was reorganised
