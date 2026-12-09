@@ -3,6 +3,11 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.13.2 (2026-12-08)
+
+- **Nothing changes in play.** The boss, player, weapon and per-frame game code was reorganised
+  into smaller pieces so new bosses, weapons and moves are easier to add. Runs behave exactly as before.
+
 ## 0.13.1 (2026-12-08)
 
 - **Weapon names appear where they should.** The name of a gun lying on the ground now floats
