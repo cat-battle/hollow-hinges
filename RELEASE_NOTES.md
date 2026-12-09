@@ -3,6 +3,11 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.14.2 (2026-12-08)
+
+- **Tidier door effects.** The dust around the cave's door is smaller, and the hospital door's
+  mist is now green so it no longer looks like the cave's.
+
 ## 0.14.1 (2026-12-08)
 
 - **Every door arrives its own way.** The door that grows in the boss room now kicks up
