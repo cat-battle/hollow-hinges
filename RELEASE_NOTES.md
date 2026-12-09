@@ -3,6 +3,13 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.14.1 (2026-12-08)
+
+- **Every door arrives its own way.** The door that grows in the boss room now kicks up
+  something of its theme: straw on the farm, sparks and steam on the ship, rock dust in the
+  cave, snow at Christmas, glitching light in the neon level, confetti at the zoo and mist in
+  the hospital.
+
 ## 0.14.0 (2026-12-08)
 
 - **A door out of the boss room.** When a boss falls on a run, a door grows where it died,
