@@ -76,4 +76,7 @@ Hard), the music and sound volume, the screen shake, fullscreen and the full lis
 The game remembers your settings next time. Press F1 in the editor for its controls.
 
 Hollow Hinges is free to play and to share unmodified; it may not be sold or modified (see
-LICENSE.txt). Built with SDL3 (zlib license, see LICENSE-SDL3.txt).
+LICENSE). Versions 0.6.0 and earlier were released under the MIT License. Built with SDL3
+(zlib license; its licence text ships in each download).
+
+This repository only hosts the game's downloads.
