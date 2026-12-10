@@ -3,6 +3,12 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.14.3 (2026-12-09)
+
+- **`--help` and `--version`.** Run the game from a terminal with `--help` to see its options,
+  or `--version` for the version, without opening the window. An option the game doesn't know
+  now prints an error instead of starting the game.
+
 ## 0.14.2 (2026-12-08)
 
 - **Tidier door effects.** The dust around the cave's door is smaller, and the hospital door's
