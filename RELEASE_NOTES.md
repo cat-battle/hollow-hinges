@@ -3,6 +3,13 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.15.0 (2026-12-09)
+
+- **A balance report for testers.** `scripts/balance.sh` in the source plays whole runs with the
+  built-in autoplayer and prints win rates, run times and teeth per dread level. For the game
+  itself, `--report` prints one result line when a run ends, and `--no-render` runs without
+  drawing, much faster. Nothing changes in normal play.
+
 ## 0.14.3 (2026-12-09)
 
 - **`--help` and `--version`.** Run the game from a terminal with `--help` to see its options,
