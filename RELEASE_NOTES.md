@@ -3,6 +3,20 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.16.0 (2026-12-10)
+
+- **Help us measure the game: a play log.** Every run you play is now written, one line per
+  stage, to a file called `runs.jsonl` in the game's settings folder: how long each stage took,
+  the damage you took and from what, what killed you, the perks you picked, the boss fight, and
+  a path of your health over time. It stays on your computer; nothing is sent anywhere. To help
+  test the game, press SETTINGS, then OPEN PLAY DATA FOLDER, and send `runs.jsonl` to the
+  person who gave you the game.
+- **How did it feel?** The death and victory screens of a run ask for a rating from 1 to 5
+  (LEFT/RIGHT or the number keys) and an optional note: too hard, too easy, too slow or unfair.
+  Skipping it is fine; A / Enter goes on without rating.
+- **Mark this moment.** The pause menu has MARK THIS MOMENT during a stage (F2 on a keyboard)
+  for when something felt wrong. The log keeps the time and place.
+
 ## 0.15.0 (2026-12-09)
 
 - **A balance report for testers.** `scripts/balance.sh` in the source plays whole runs with the

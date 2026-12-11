@@ -51,6 +51,7 @@ An Xbox (or any SDL-supported) controller works out of the box, and so do keyboa
 | Zoom          | R3 (click stick)    | Ctrl + wheel, - / =    |
 | Map           | View                | Tab                    |
 | Pause / menu  | Start               | Esc                    |
+| Mark a bad moment | Pause menu     | F2                     |
 
 **Hinge oil** is your heal: a squirt gives back 40% of your health over a moment, then the
 can takes 25 seconds to refill (the can by your health bar shows how full it is).
@@ -71,12 +72,17 @@ stay locked: the night decides where you go.
 Quit in the middle of a run and the Crossroads menu offers **Continue run**, which puts you back at
 the start of the stage you were on.
 
+**Help test the game.** Every run you play is logged to a file, `runs.jsonl`, in the game's
+settings folder (`%APPDATA%\HollowHinges` on Windows, `~/.local/share/HollowHinges` on Linux;
+Settings > **Open play data folder** opens it). It holds timings, damage and what killed you,
+and stays on your computer: nothing is sent anywhere, and you can delete the file whenever you
+like. If you are testing for someone, send them that file. When a run ends, rate how it felt
+from 1 to 5 (left / right or the number keys; skipping is fine), and use **Mark this moment**
+in the pause menu (F2 on a keyboard) when something felt wrong.
+
 In the game, Esc / Start opens the menu; **Settings** has the difficulty (Easy, Normal or
-Hard), the music and sound volume, the screen shake, fullscreen and the full list of controls. F11 also toggles fullscreen.
+Hard), the music and sound volume, the screen shake, fullscreen, the play data folder and the full list of controls. F11 also toggles fullscreen.
 The game remembers your settings next time. Press F1 in the editor for its controls.
 
 Hollow Hinges is free to play and to share unmodified; it may not be sold or modified (see
-LICENSE). Versions 0.6.0 and earlier were released under the MIT License. Built with SDL3
-(zlib license; its licence text ships in each download).
-
-This repository only hosts the game's downloads.
+LICENSE.txt). Built with SDL3 (zlib license, see LICENSE-SDL3.txt).
