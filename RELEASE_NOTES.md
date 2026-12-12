@@ -3,6 +3,16 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.19.0 (2026-12-11)
+
+- **Walls cast shadows.** Pumpkins, lamps, light panels, your own glow and the flash of every
+  shot now stop at walls instead of shining through them, and light up the wall faces they
+  reach. The dark behind a corner is really dark now.
+- **Half-seen at the edge of the beam.** A faint spill of light reaches past the flashlight's
+  edge, so something standing just outside it shows as a dim shape.
+- **An old torch.** Every so often the flashlight sputters for a moment, more often when you
+  are badly hurt.
+
 ## 0.18.0 (2026-12-11)
 
 - **A third choice at the shrine: a curse.** Take it instead of the gift or the relic and the
