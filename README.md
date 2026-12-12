@@ -69,6 +69,8 @@ you pulled. Stand by the signpost and press A / Enter to trade teeth to the crow
 that last: the SPECIAL perks, a gun to start with, more health. Win a run and the crow
 lets you raise the **dread**, which makes the night harder and pays more. The other doors
 stay locked: the night decides where you go.
+When a boss falls, a **shrine** stands beside the door to the next stage: walk into it to
+trade some health for a perk, or take the boss's **relic**, a one-run item with a drawback.
 Quit in the middle of a run and the Crossroads menu offers **Continue run**, which puts you back at
 the start of the stage you were on.
 

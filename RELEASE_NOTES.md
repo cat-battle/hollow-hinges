@@ -3,6 +3,27 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.17.0 (2026-12-11)
+
+- **A shrine beside each boss door, and a relic from every boss.** When a boss falls on a run (all
+  but the last), a shrine stands beside the door to the next stage. Walk into its circle and
+  the game stops on a choice: *a gift* (pick one of three perks, for 30% of your max health) or
+  *the boss's relic*, which is free but has a drawback and lasts the rest of the run. Leave
+  with B / Esc, or just walk on to the door. Each boss leaves its own:
+  - **Mr. Giggles, the Red Nose:** kills pop a blast of confetti that hurts what is near. Enemies
+    notice you from 40% farther.
+  - **The Mother, the Brood Heart:** the hinge oil can refills twice as fast. -20% max health.
+  - **The Broodmother, the Spinneret:** a dash leaves webs that slow enemies. Smaller flashlight.
+  - **Bad Santa, the Lump of Coal:** what you hit burns. -10% move speed.
+  - **The Banshee, the Wail:** a dash stops what it passes through in its tracks. The hinge oil
+    heals half as much.
+  - **Gnash, the Tusk:** +60% bat damage and knockback. -30% magazine size.
+  - **The Surgeon, Second Opinion:** heal 5 HP per kill. -25% max health.
+- **A run summary.** After a run's death or victory screen, A / Enter opens a page on how the
+  run went: each stage with its time and kills, what killed you and what hurt you most, your
+  build (level, health, guns, every perk and relic you took) and the totals. The feel rating moved
+  there, so you can rate the run after reading it. B skips straight back to the Crossroads.
+
 ## 0.16.0 (2026-12-10)
 
 - **Help us measure the game: a play log.** Every run you play is now written, one line per
