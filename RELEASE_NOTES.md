@@ -3,6 +3,20 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.20.0 (2026-12-11)
+
+- **A door home.** When a boss falls on the first or second stage, a second door grows beside
+  the one to the next stage. It looks like the door you came in by and leads back to the
+  Crossroads: walk through it to end the run and keep your teeth. Walk up to either door and a
+  sign over it says where it goes.
+- **Footsteps in the dark.** What hunts you outside your light can now be heard before it is
+  seen: the nearest few make a soft sound with each step, on their side of the screen and
+  louder as they close in. Corn rustles, little feet click, snow crunches, something drags
+  its foot down the ward, the big ones thud, and ghosts whisper.
+- **Reduce flicker** (Settings). Steady lights instead of strobes: power cuts, glitches,
+  flickering lamps and signs hold an even light, lightning is softer, and the flashlight no
+  longer sputters or stutters back on after the Banshee's scream.
+
 ## 0.19.0 (2026-12-11)
 
 - **Walls cast shadows.** Pumpkins, lamps, light panels, your own glow and the flash of every

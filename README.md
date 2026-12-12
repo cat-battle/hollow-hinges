@@ -71,7 +71,8 @@ lets you raise the **dread**, which makes the night harder and pays more. The ot
 stay locked: the night decides where you go.
 When a boss falls, a **shrine** stands beside the door to the next stage: walk into it to
 trade some health for a perk, take the boss's **relic** (a one-run item with a drawback), or
-take a **curse**: the next stage is harder, and its teeth are worth more.
+take a **curse**: the next stage is harder, and its teeth are worth more. A second door grows
+beside it too: it leads back to the Crossroads and ends the run, keeping the teeth.
 Quit in the middle of a run and the Crossroads menu offers **Continue run**, which puts you back at
 the start of the stage you were on.
 
@@ -84,7 +85,7 @@ from 1 to 5 (left / right or the number keys; skipping is fine), and use **Mark 
 in the pause menu (F2 on a keyboard) when something felt wrong.
 
 In the game, Esc / Start opens the menu; **Settings** has the difficulty (Easy, Normal or
-Hard), the music and sound volume, the screen shake, fullscreen, the play data folder and the full list of controls. F11 also toggles fullscreen.
+Hard), the music and sound volume, the screen shake, reduce flicker (steady lights instead of strobes), fullscreen, the play data folder and the full list of controls. F11 also toggles fullscreen.
 The game remembers your settings next time. Press F1 in the editor for its controls.
 
 Hollow Hinges is free to play and to share unmodified; it may not be sold or modified (see
