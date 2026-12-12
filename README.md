@@ -70,7 +70,8 @@ that last: the SPECIAL perks, a gun to start with, more health. Win a run and th
 lets you raise the **dread**, which makes the night harder and pays more. The other doors
 stay locked: the night decides where you go.
 When a boss falls, a **shrine** stands beside the door to the next stage: walk into it to
-trade some health for a perk, or take the boss's **relic**, a one-run item with a drawback.
+trade some health for a perk, take the boss's **relic** (a one-run item with a drawback), or
+take a **curse**: the next stage is harder, and its teeth are worth more.
 Quit in the middle of a run and the Crossroads menu offers **Continue run**, which puts you back at
 the start of the stage you were on.
 

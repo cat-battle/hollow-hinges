@@ -3,6 +3,14 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.18.0 (2026-12-11)
+
+- **A third choice at the shrine: a curse.** Take it instead of the gift or the relic and the
+  next stage is played at two higher dread levels (tougher enemies, hits that hurt more, bigger
+  crowds), but everything it pays in teeth, kills and the clear bonus alike, is worth 75% more.
+  It lasts that one stage, shows **CURSED** by the stage counter, and is kept if you quit and
+  continue the run.
+
 ## 0.17.0 (2026-12-11)
 
 - **A shrine beside each boss door, and a relic from every boss.** When a boss falls on a run (all
