@@ -3,6 +3,13 @@
 Newest first. Only the latest version is kept on the Releases page; this file keeps the
 history. Your settings and levels carry over between versions unless noted.
 
+## 0.20.1 (2026-12-12)
+
+- **Shots go where you see them go.** Aiming at a close enemy's head or legs, or past it
+  through its body, could miss, because shots hit it at its feet. Now a shot whose line
+  crosses an enemy's body on screen goes to that enemy, so far more of your aimed shots land,
+  up close most of all. This works with the mouse and the controller alike.
+
 ## 0.20.0 (2026-12-11)
 
 - **A door home.** When a boss falls on the first or second stage, a second door grows beside
